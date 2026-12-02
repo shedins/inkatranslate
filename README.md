@@ -33,7 +33,7 @@ Tradutor automático de jogos Ren'Py / Visual Novels com suporte a **10 provedor
 
 ## 📸 Capturas de tela
 
-> _Adicione aqui prints da interface principal, aba de glossário, language_dict, etc._
+
 
 ---
 
@@ -156,17 +156,9 @@ INKA-Tradutor/                    ← extraído do .zip
 
 ---
 
-## 🛠 Build próprio (para desenvolvedores)
+## 🛠 Build própria
 
-Para gerar seu próprio `.exe`:
-```bash
-build.bat
-```
-Resultado em `dist/INKA-Tradutor-release/`.
 
-Configure `__github_repo__` em [`app.py`](app.py) para apontar para seu fork antes de buildar.
-
----
 
 ## 🤝 Contribuir
 
