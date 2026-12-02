@@ -1,8 +1,8 @@
 # 🎮 INKA - Tradutor de Ren'Py
 
-Tradutor automático de jogos Ren'Py / Visual Novels com suporte a **8 provedores de tradução** (incluindo Google grátis), proteção inteligente de variáveis, memória de tradução persistente e detecção automática de idioma.
+Tradutor automático de jogos Ren'Py / Visual Novels com suporte a **10 provedores de tradução** (incluindo Google grátis, Gemini e Groq), proteção inteligente de variáveis, memória de tradução persistente e detecção automática de idioma.
 
-[![Versão](https://img.shields.io/badge/versão-0.1.1-orange)](https://github.com/shedins/inkatranslate/releases)
+[![Versão](https://img.shields.io/badge/versão-0.8.2-orange)](https://github.com/shedins/inkatranslate/releases)
 [![Status](https://img.shields.io/badge/status-beta-yellow)]()
 [![Licença](https://img.shields.io/badge/licença-MIT-green)](LICENSE)
 [![Plataforma](https://img.shields.io/badge/plataforma-Windows-lightgrey)]()
@@ -11,7 +11,7 @@ Tradutor automático de jogos Ren'Py / Visual Novels com suporte a **8 provedore
 
 ## ✨ Principais recursos
 
-- 🌐 **8 provedores**: Google grátis (sem chave), Claude, OpenAI, DeepL, Microsoft, MyMemory, LibreTranslate, Google API
+- 🌐 **10 provedores**: Google grátis (sem chave), Claude, OpenAI, Gemini, Groq, DeepL, Microsoft, MyMemory, LibreTranslate, Google API
 - 🛡 **Proteção automática** de variáveis Ren'Py (`[var]`, `{tag}`, `%s`) — nada de `[fin]` virar `[barbatana]`
 - 📖 **Glossário** — termos com tradução fixa ou que devem ser mantidos (nomes de personagens)
 - 🧠 **Memória de tradução** persistente (SQLite) — reutiliza entre jogos
@@ -21,12 +21,19 @@ Tradutor automático de jogos Ren'Py / Visual Novels com suporte a **8 provedore
 - 🎯 **Compatível com sistemas custom** — Fashion Business (`language_dict.json`), etc.
 - 🔧 **Reparador** de traduções com variáveis quebradas
 - 🚀 **Rápido** — Google Free com batch + paralelismo (3-5× mais rápido)
+- 🔤 **Correção de fonte** — empacota DejaVuSans e troca a fonte do jogo no idioma traduzido (acentos á é í ç sempre visíveis)
+- 🪄 **Verificador de qualidade com auto-fix** — detecta e corrige espaços, pontuação e tags quebradas
+- 🌎 **Interface bilíngue** PT-BR / English, com preferências persistentes (provedor, chaves, idiomas)
+- 🗣 **Seletor de idioma automático** — gera o `language_switch.rpy` com a chave correta do jogo (incl. jogos `language_dict.json`)
+- 🏆 **Tradução nativa universal** — gera blocos `translate <id>` oficiais do Ren'Py direto dos `.rpyc`, mesmo sem `tl/` prévio
+- 🩺 **Aba Diagnóstico** — cole o texto sem tradução e o INKA descobre a causa e oferece a correção
+- 📋 **Menus do engine em pt-BR** — Save/Load/Skip/confirmações traduzidos automaticamente (`common_inka.rpy`)
 
 ---
 
 ## 📸 Capturas de tela
 
-![Texto Alternativo](https://i.imgur.com/TEjoxoUl.jpg)
+> _Adicione aqui prints da interface principal, aba de glossário, language_dict, etc._
 
 ---
 
@@ -37,7 +44,7 @@ Tradutor automático de jogos Ren'Py / Visual Novels com suporte a **8 provedore
 1. Baixe a última versão em **[Releases](https://github.com/shedins/inkatranslate/releases)**
 2. Extraia o `.zip` em qualquer pasta
 3. Clique duas vezes em **`INKA-Tradutor.exe`**
-
+4. O navegador abre em `http://localhost:5000`
 
 ### Opção 2 — Código-fonte (Python 3.10+)
 
